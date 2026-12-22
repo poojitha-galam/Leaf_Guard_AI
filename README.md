@@ -88,7 +88,7 @@ python app.py
 4. **Disease Classification:** The model predicts the corresponding disease category.
 5. **Result Display:** The prediction is presented to the user.
 
-## 🚀 Future Enhancements
+## 🚀 Future Enhancements    
 
 - Support for additional plant species.
 - Improve model accuracy through larger datasets.
