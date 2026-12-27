@@ -1,10 +1,10 @@
 import pandas as pd
 import numpy as np
-
+            
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import MinMaxScaler
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
-from scipy.stats import pearsonr
+from scipy.stats import pearson
 
 from sklearn.tree import DecisionTreeRegressor
 from sklearn.neighbors import KNeighborsRegressor
@@ -13,7 +13,7 @@ from sklearn.neural_network import MLPRegressor
 from sklearn.ensemble import AdaBoostRegressor
 
 
-# =========================
+# =========================                        
 # Load dataset
 # =========================
 data = pd.read_csv("plant_stress_dataset_50000_rows.csv")
