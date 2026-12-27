@@ -10,7 +10,7 @@ The main objective is to support early disease identification, improve plant hea
 
 - Detect plant leaf diseases using image classification.
 - Analyze leaf images to identify potential diseases.
-- Support early identification of plant health problems.
+- Support early identification of plant health problems.                        
 - Reduce manual effort in identifying leaf diseases.
 - Promote smarter and technology-driven agriculture.
 
