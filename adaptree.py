@@ -5,10 +5,10 @@ import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 import seaborn as sns
 from sklearn.model_selection import train_test_split
-from sklearn.preprocessing import normalize, StandardScaler
+from sklearn.preprocessing import normalize, StandardScaler                                                               
 from sklearn.impute import SimpleImputer
 from sklearn.feature_selection import mutual_info_regression
-from sklearn.tree import DecisionTreeRegressor
+from sklearn.tree import DecisionTreeRegressor                                                   
 from sklearn.neighbors import KNeighborsRegressor
 from sklearn.linear_model import LinearRegression                                                                                                                                                                         
 from sklearn.ensemble import AdaBoostRegressor, RandomForestRegressor, VotingRegressor
