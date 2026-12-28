@@ -9,7 +9,7 @@ from scipy.stats import pearson
 from sklearn.tree import DecisionTreeRegressor
 from sklearn.neighbors import KNeighborsRegressor
 from sklearn.linear_model import LinearRegression
-from sklearn.neural_network import MLPRegressor
+from sklearn.neural_network import MLPRegressor        
 from sklearn.ensemble import AdaBoostRegressor
 
                                                                                                                                                           
